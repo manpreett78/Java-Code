@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [CrossBrowserSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Testing on firefox(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="TestNGPrograms.testAmazonSearchAndClickCross">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="searchAndClickCross"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- TestNGPrograms.testAmazonSearchAndClickCross -->
+      <class name="TestNGPrograms.testAmazonsearchCross">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="quitBrowser"/>
+          <include name="AmazonSearchCross"/>
+        </methods>
+      </class> <!-- TestNGPrograms.testAmazonsearchCross -->
+    </classes>
+  </test> <!-- Testing on firefox(failed) -->
+</suite> <!-- Failed suite [CrossBrowserSuite] -->

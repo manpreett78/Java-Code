@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-24T22:24:47 IST" name="Default suite" finished-at="2026-06-24T22:25:05 IST" duration-ms="18404">
+    <groups>
+    </groups>
+    <test started-at="2026-06-24T22:24:47 IST" name="Default test" finished-at="2026-06-24T22:25:05 IST" duration-ms="18404">
+      <class name="TestNGPrograms.testSearchCity">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestNGPrograms.testSearchCity@618b19ad]" started-at="2026-06-24T22:24:47 IST" name="launchBrowser" finished-at="2026-06-24T22:25:00 IST" duration-ms="13007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="searchCity()[pri:0, instance:TestNGPrograms.testSearchCity@618b19ad]" started-at="2026-06-24T22:25:00 IST" name="searchCity" finished-at="2026-06-24T22:25:05 IST" duration-ms="5336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchCity -->
+      </class> <!-- TestNGPrograms.testSearchCity -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
